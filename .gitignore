@@ -1,0 +1,6 @@
+# Sản phẩm build
+*.exe
+*.zip
+
+# Nhật ký khi chạy thử
+*.log

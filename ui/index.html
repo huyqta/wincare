@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WinCare</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><strong>WinCare <b id="ver"></b></strong><span id="host"></span></div>
+  <nav id="nav" aria-label="Các mục"></nav>
+  <div id="rights"></div>
+</aside>
+<main id="main" tabindex="-1"></main>
+<dialog id="review" aria-labelledby="rv-title">
+  <header><h2 id="rv-title"></h2><p id="rv-sub"></p></header>
+  <div id="rv-body"></div>
+  <menu><span id="rv-foot"></span><button type="button" id="rv-no">Hủy</button><button type="button" id="rv-yes" class="primary"></button></menu>
+</dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
