@@ -69,3 +69,11 @@ Khi thêm tính năng có thay đổi máy, hãy trả về `action` hoặc `fil
 ## Gỡ bỏ
 
 Xóa file exe, thư mục `%LOCALAPPDATA%\WinCare` và khóa registry `SOFTWARE\WinCare` trong HKCU, HKLM.
+
+## Giấy phép
+
+Copyright (C) 2026 huyqta
+
+WinCare là phần mềm tự do, phát hành theo [GNU Affero General Public License](LICENSE) phiên bản 3 hoặc mới hơn (AGPL-3.0-or-later). Bạn được dùng, sửa và phân phối lại, với điều kiện bản sửa đổi khi phân phối hoặc cho người khác dùng qua mạng cũng phải công bố mã nguồn theo cùng giấy phép.
+
+Phần mềm được cung cấp nguyên trạng, KHÔNG CÓ BẢO HÀNH.
